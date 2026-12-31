@@ -708,7 +708,7 @@ GET /api/v1/surugaya/campaigns/detail?url=https://www.suruga-ya.jp/campaign/xxx
 | 变量 | 默认值 | 说明 |
 |------|--------|------|
 | PORT | 8080 | 网关监听端口 |
-| SURUGAYA_API_URL | http://153.231.197.185 | 骏河屋国内版 API |
+| SURUGAYA_API_URL | http://8.211.186.14:80 | 骏河屋国内版 API |
 | YAHOO_AUCTION_API_URL | http://localhost:3001 | Yahoo 拍卖 API |
 | ELASTICSEARCH_URL | http://localhost:9200 | ES 地址 |
 | ES_INDEX_NAME | rakutao_products | ES 索引名 |

@@ -18,7 +18,7 @@ services:
       - ELASTICSEARCH_URL=http://elasticsearch:9200
       - ES_INDEX_NAME=rakutao_products
       - AI_SERVICE_URL=http://ai-service:8000
-      - SURUGAYA_API_URL=http://153.231.197.185
+      - SURUGAYA_API_URL=http://8.211.186.14:80
       - YAHOO_AUCTION_API_URL=http://yahoo-proxy:3001
       - REDIS_URL=redis://redis:6379
       - MALL_TRANSLATE_URL=http://cloud.gamestudio.tech/mall-translate

@@ -83,7 +83,7 @@ func main() {
 	// Register Surugaya adapter.
 	surugayaURL := os.Getenv("SURUGAYA_API_URL")
 	if surugayaURL == "" {
-		surugayaURL = "http://153.231.197.185"
+		surugayaURL = "http://8.211.186.14:80"
 	}
 	reg.Register(registry.PlatformMeta{
 		ID:     "surugaya",
